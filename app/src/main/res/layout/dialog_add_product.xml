@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Product"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etProdName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Product Name (e.g., Engine Valve)"
+        android:inputType="textCapWords"
+        android:layout_marginBottom="8dp"
+        tools:ignore="Autofill"/>
+
+    <EditText
+        android:id="@+id/etProdPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Price (e.g., 5000)"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="8dp"
+        tools:ignore="Autofill"/>
+
+    <EditText
+        android:id="@+id/etProdCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Category (e.g., Spares)"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etProdImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Image URL (Paste a link)"
+        android:layout_marginBottom="16dp"/>
+
+</LinearLayout>
